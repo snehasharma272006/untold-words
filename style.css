@@ -1,0 +1,301 @@
+:root {
+  --color-bg: #f8dede;
+  --color-bg-deep: #f2c9c9;
+  --color-card: #fffaf7;
+  --color-ink: #2e1f1f;
+  --color-ink-soft: rgba(46, 31, 31, 0.6);
+  --color-gold: #c9a227;
+  --color-gold-soft: rgba(201, 162, 39, 0.15);
+  --color-seal: #8c2f39;
+  --color-seal-dark: #6b1f28;
+
+  --radius-card: 20px;
+  --shadow-card: 0 20px 40px rgba(90, 40, 40, 0.10);
+
+  --font-display: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-bg-deep) 100%);
+  color: var(--color-ink);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 70px 24px 60px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-seal);
+  opacity: 0.75;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 42px;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.italic-accent {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--color-seal);
+}
+
+.subtitle {
+  font-family: var(--font-display);
+  font-style: italic;
+  opacity: 0.65;
+  margin: 10px 0 36px;
+  font-size: 17px;
+}
+
+.card, .note-card {
+  background: var(--color-card);
+  padding: 26px 24px;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 22px;
+  text-align: left;
+  border: 1px solid rgba(140, 47, 57, 0.08);
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.card-heading-text {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--color-ink-soft);
+}
+
+.field-label {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+  margin: 14px 0 6px;
+}
+
+.field-label:first-of-type {
+  margin-top: 0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(140, 47, 57, 0.15);
+  font-family: inherit;
+  font-size: 15px;
+  background: #fff;
+  color: var(--color-ink);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(46, 31, 31, 0.35);
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 3px var(--color-gold-soft);
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+button {
+  background: var(--color-gold);
+  color: #fff;
+  border: none;
+  padding: 13px;
+  width: 100%;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 18px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  transition: transform 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  opacity: 0.92;
+  box-shadow: 0 6px 18px rgba(201, 162, 39, 0.35);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--color-seal);
+  outline-offset: 2px;
+}
+
+.song {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  color: var(--color-seal);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.song:hover {
+  text-decoration: underline;
+}
+
+.hint-label {
+  font-family: var(--font-display);
+  font-style: italic;
+  opacity: 0.6;
+  margin-bottom: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+#searchStatus {
+  margin-top: 10px;
+}
+
+/* ============================
+   THE WAX SEAL — signature element
+   Built entirely with CSS, no image needed.
+   ============================ */
+
+.seal {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #a53e49, var(--color-seal) 60%, var(--color-seal-dark) 100%);
+  box-shadow:
+    inset 0 -4px 8px rgba(0,0,0,0.25),
+    inset 0 3px 4px rgba(255,255,255,0.15),
+    0 4px 10px rgba(140, 47, 57, 0.35);
+  flex-shrink: 0;
+  transition: transform 0.4s ease;
+}
+
+.seal::before {
+  content: "U";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 18px;
+  color: rgba(255, 240, 225, 0.85);
+  text-shadow: 0 1px 1px rgba(0,0,0,0.3);
+}
+
+.seal--small {
+  width: 32px;
+  height: 32px;
+}
+
+.seal--small::before {
+  font-size: 14px;
+}
+
+/* On each unlockable note, the seal sits next to the recipient's name */
+.note-card .card-heading .seal {
+  width: 36px;
+  height: 36px;
+}
+
+.note-card .card-heading .seal::before {
+  font-size: 15px;
+}
+
+/* When passcode is correct: seal cracks and fades away */
+.seal.is-breaking {
+  animation: sealBreak 0.6s ease forwards;
+}
+
+@keyframes sealBreak {
+  0% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  40% {
+    transform: scale(1.15) rotate(-8deg);
+  }
+  100% {
+    transform: scale(0.3) rotate(25deg);
+    opacity: 0;
+  }
+}
+
+/* When passcode is wrong: whole card gives a gentle "no" shake */
+.note-card.is-shaking {
+  animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+/* When message reveals: soft fade + rise, feels like unveiling */
+.message.revealing {
+  animation: reveal 0.5s ease forwards;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 50px 18px 40px;
+  }
+  h1 {
+    font-size: 34px;
+  }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untold Words</title>
+
+  <!-- Google Fonts: Playfair Display for headlines, Inter for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <p class="eyebrow">a place for the words you never said</p>
+    <h1>Untold <span class="italic-accent">Words</span></h1>
+    <p class="subtitle">Some words are meant to be found.</p>
+
+    <div class="card">
+      <label class="field-label" for="searchInput">Find someone</label>
+      <input
+        id="searchInput"
+        placeholder="Who are you looking for?"
+      />
+      <button id="searchBtn">Find my words</button>
+      <p id="searchStatus" class="hint-label hidden"></p>
+    </div>
+
+    <form id="noteForm" class="card">
+      <div class="card-heading">
+        <span class="seal seal--small" aria-hidden="true"></span>
+        <span class="card-heading-text">Leave a note</span>
+      </div>
+      <label class="field-label" for="recipient">For</label>
+      <input id="recipient" placeholder="Their name" required />
+
+      <label class="field-label" for="hint">Hint</label>
+      <input id="hint" placeholder="Something only they'd recognize" required />
+
+      <label class="field-label" for="song">Song</label>
+      <input id="song" placeholder="YouTube or Spotify link" required />
+
+      <label class="field-label" for="message">Message</label>
+      <textarea id="message" placeholder="Your message..." required></textarea>
+
+      <label class="field-label" for="pass">Passcode</label>
+      <input id="pass" type="password" placeholder="Only they will know this" required />
+
+      <button type="submit">Seal the note</button>
+    </form>
+
+    <div id="notesContainer"></div>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
