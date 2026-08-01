@@ -1,20 +1,46 @@
-# Untold Words
+💌 Untold Words
+🌐 Live Demo: https://untoldwords.netlify.app
 
-An anonymous message-sharing website where users can send untold, unsaid, and unsent words.
+Some words are never spoken. This is a place for them.
 
-## About
-Untold Words is a simple frontend web project that allows people to express their thoughts anonymously, without login or identity.
+Untold Words is an anonymous message-sharing web application where anyone can write the words they never got to say. Whether it's a confession, a goodbye, an apology, or something left unsent, the platform provides a simple and safe space to express those thoughts anonymously.
 
-## Built With
-- HTML
-- CSS
-- JavaScript
-- Firebase
+This was my first frontend project, built to explore web development, Firebase, and creating interactive user experiences.
 
-## Features
-- Anonymous message submission
-- Clean and minimal UI
-- Frontend-only project
 
-## Purpose
-This project was built to practice frontend development and create a safe space for anonymous expression.
+💌 Send anonymous messages
+🔒 No login or personal information required
+🎵 Optional song attachment to express emotions
+🎨 Clean and minimal interface
+☁️ Firebase integration for storing messages
+📱 Responsive design for desktop and mobile
+🛠️ Tech Stack
+HTML5
+CSS3
+JavaScript (Vanilla JS)
+Firebase (Firestore)
+Netlify (Deployment)
+
+
+📂 Project Structure
+.
+├── index.html
+├── style.css
+├── script.js
+├── firebase.js
+└── README.md
+
+
+🌱 Why I Built This
+
+This project started as a fun idea and became my first complete frontend application.
+
+I wanted to build something simple yet meaningful—a place where people could leave the words they never had the chance (or courage) to say. Along the way, I learned how to:
+
+Build responsive web pages
+Connect a frontend application with Firebase
+Store and retrieve data from Firestore
+Organize a small web project
+Improve my JavaScript skills
+
+Although it's a beginner project, it marked the beginning of my journey into software development.
